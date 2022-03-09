@@ -41,3 +41,26 @@
 * Yasin: Yesterday I submitted my portfolio and work on answering questions from the question bank. Today I will continue the review of all past topics. Roadblock is getting a grasp on Talend.
 
 * Abdul: Yesterday I started reviewing prior study materials, preparing for project 3, working on the portfolio. Today I will continue studying the overall study materials and working on project 3. Roadblock is overall study materials.
+
+# Wednesday
+
+* Jacob: Yesterday I worked on the models and database of project 3, tested it out, studied for the quiz, finished my portfolio. Today I will continue to work on project 3, study for next week's interviews, and do the coding challenge. There are no roadblocks.
+
+* Yasin: Yesterday I worked on my portfolio and reviewed interview questions. Today I'm going to continue reviewing interview questions and take the coding challenge. No roadblocks.
+
+* James: Yesterday I worked on my portfolio and did practice problems. Today I will do more HackerRank problems and take QC coding challenge. No roadblocks.
+
+* Nathan: Yesterday I studied for the quiz and worked on my portfolio. Today I will study interview materials and take the QC code challenge. No roadblocks.
+
+* Jacarri: Yesterday I worked on the question bank questions and submitted my portfolio and messed with talend. Today I want to continue prepping for my interviews and complete coding challenge. No roadblocks.
+
+* Jesus: Yesterday I worked on the project to make it run, I remade the resource packet to connect the project to my DB and refactored the models. Got the login and registration working. Today I plan on taking the coding challenge, working on my portfolio and looking over the past curriculum. Currently no Roadblocks.
+
+* Abdul: Yesterday I studied prior study materials, took the quiz, working on my portfolio . Today I will complete the portfolio, continue studying the overall study materials. Roadblocks overall study materials.
+
+* Johnathan: Yesterday I worked on portfolio and took the quiz. Today I will study for interviews and take coding challenge. No roadblocks so far.
+
+* Zahtae: Yesterday I worked on interview questions. Today o will do the same and work on p3 & portfolio. No roadblocks.
+
+
+
