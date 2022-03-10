@@ -18,7 +18,7 @@
 
 * Jesus - Yesterday I reviewed notes on DevOps. Today I will look over the other team's project 2 to learn more programming skills. Roadblocks: Remember the earlier curriculum.
 
-* Abdul - This weekend I configured the Amazon ec2 and installed Java, Git and tomcat on the instance, I also configured the Jenkins. Today I will start reviewing the prior study materials. Roadblocks overall study materials.
+* Abdul - This weekend I configured the Amazon ec2 and installed Java, Git, and tomcat on the instance, I also configured the Jenkins. Today I will start reviewing the prior study materials. Roadblocks overall study materials.
 
 # Tuesday
 
@@ -63,6 +63,32 @@
 * Zahtae: Yesterday I worked on interview questions. Today o will do the same and work on p3 & portfolio. No roadblocks.
 
 * J.D: Yesterday I studied for interviews and went over the content over the course. Today I will finish my portfolio and redo the quiz. No roadblocks.
+
+# Thursday
+
+* Jacob: Yesterday I did the QC coding challenge and studied for next week's interviews. Today I will continue to study for interviews and work on project 3. There are no roadblocks.
+
+* Jesus: Yesterday I did the coding challenge and had my 1 on 1 with dan. Today I will work on the project and try to make it work on my end. So far no Roadblocks.
+
+* J.D: Yesterday I studied for interviews. Today I will work on the coding challenge and study more coding challenges. No roadblocks.
+
+* Yasin: Yesterday I completed a few hacker rank challenges and took the coding challenge. Today I will answer questions from the question bank and do more hacker rank challenges. No roadblocks.
+
+* Nathan: Yesterday I studied for the mock interview. Today I will do the coding challenge and work on project 3. No roadblocks.
+
+* Jacarri: Yesterday I studied the spreadsheet questionnaire and worked on preparing for my mock interview. Today do my mock interview and study. There are no roadblocks.
+
+* Zahtae: Yesterday I studied the spreadsheet questionnaire and worked on preparing for my mock interview. Today do my mock interview and study. There are no roadblocks.
+
+* James: Yesterday I did some HackerRank problems, the coding challenge, and interview prep. Today I will prep for my mock interview and get familiar with the P3 code base.
+
+* Abdul: Yesterday I worked on the portfolio, preparing for the mock interview, reviewing the prior study materials. Today I will attend the mock interview, take the coding quiz and continue studying the study materials. Roadblocks overall study materials.
+
+* Johnathan: Yesterday I submitted my portfolio, studied for the interviews, and went through a mock interview. Today I will go through more hacker rank problems and work on project 3. No roadblocks.
+
+
+
+
 
 
 
