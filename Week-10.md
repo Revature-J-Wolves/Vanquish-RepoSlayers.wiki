@@ -86,10 +86,27 @@
 
 * Johnathan: Yesterday I submitted my portfolio, studied for the interviews, and went through a mock interview. Today I will go through more hacker rank problems and work on project 3. No roadblocks.
 
+# Friday
 
+* Jacob: Yesterday I studied for interviews and worked on the Talend portion of project 3. Today I will mainly focus on studying for interviews, doing a mock interview, and perhaps work on project 3 some more. My roadblock is Talend.
 
+* Abdul: Yesterday I attended mock interview, reviewing overall study materials, studying Talend. Today I will continue studying the overall study materials. Roadblocks overall study materials.
 
+* Jesus: Yesterday I started filling out the question bank in order to study what we have learned through the course. Today I plan on continuing my studies with a focus on Java today. So far no Roadblocks.
 
+* J.D: Yesterday I went over Talend and study materials. Today I will prepare for mock interviews and go over soft skill questions. No roadblocks.
+
+* Johnathan: Yesterday I helped out on Talend portion of p3 and prepped for interviews. Today I will prep for interviews. No roadblocks.
+
+* Jacarri: Yesterday I worked on talend with the group and answered a few questions from the research questions and studied and prepped for my interview. Today I want to continue working in Talend and studying. No roadblocks.
+
+* Yasin: Yesterday I worked on interview prep questions and a little bit of project 3. Today I will work on more interview questions and attempt my project 3 research question with JD. No roadblocks.
+
+* Nathan: Yesterday I studied for interviews and worked on project 3. Today I will continue studying for interviews. No roadblocks.
+
+* James: Yesterday I prepped for mock/actual interviews. Today I will work on P3. No roadblocks.
+
+* Zahtae: Yesterday I studied for interview. Today I will do the same. No roadblocks.
 
 
 
