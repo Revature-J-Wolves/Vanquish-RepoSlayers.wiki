@@ -20,6 +20,24 @@
 
 * James: Yesterday I studied for interviews. Today I will work on project 3 and continue prepping. No roadblocks.
 
+# Tuesday
 
+* Jacob: Yesterday I studied for interviews and worked on the Talend portion of project 3. Today I will continue to study for interviews and QC, will do the interview with AFS, and do the final QC. There are no roadblocks.
 
+* Jesus: Yesterday I studied for my QC by filling out the question bank and taking some Hackerrank questions. Today I plan on filling out more of the question bank and preparing for my AFS interview tomorrow. So far no Roadblocks.
 
+* Zahtae: Yesterday I studied for interviews. Today o will do the same. No roadblocks.
+
+* Yasin: Yesterday I prepared for my interview and studied for QC. Today I will do the same and practice coding challenges. No roadblocks.
+
+* Johnathan: Yesterday I studied for interviews. Today I will study for interviews. No roadblocks.
+
+* Jacarri: Yesterday I prepped for my interview today and studied some material pertaining to technical interviews. Today I want to perform exceptionally well on my interview and pass the QC and there are no roadblocks.
+
+* Abdul: Yesterday I attended the panel interview, worked on the project, and prepared for the cumulative QC. Today I will attend the QC and continue studying overall study materials. Roadblocks overall study materials.
+
+* Nathan: Yesterday I studied for QC. Today I will continue studying for QC and begin prepping for my interview. No roadblocks.
+
+* J.D: Yesterday I studied for QC and interview. Today I will study for QC and interview. No roadblocks.
+
+* James: Yesterday I prepared for my AFS interview. Today I will do some last-minute studying. No roadblocks.
