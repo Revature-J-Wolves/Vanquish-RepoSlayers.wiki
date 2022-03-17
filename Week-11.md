@@ -59,3 +59,21 @@
 * Yasin - Yesterday I practiced SQL HackerRank questions and studied for my interview. Today I will continue studying for my interview. No roadblocks
 
 * Jacarri - Yesterday I studied for the panel and Today I passed my panel and will be working and playing with talend. there are definitely no roadblocks now.
+
+# Thursday
+
+Zahtae: Yesterday I studied for interview. Today  will do the same. No roadblock.
+
+Yasin: Yesterday I reviewed what was on my portfolio and practiced for my interview. Today I will do the final preparations for my interview. No roadblocks
+
+Jesus: Yesterday I had my AFS interview and today I have my panel interview. Today I will take look at my assigned project question. So far no Roadblocks.
+
+Nathan: Yesterday I worked on the question bank. Today I will prep for my AFS interview and continue working on the question bank. No roadblocks.
+
+Abdul: Yesterday I reviewed the overall study materials. Today continue studying the overall study materials for upcoming panel interview and client interview. Roadblocks the overall study materials.
+
+Johnathan: Had my AFS interview. Today: Panel interview. Roadblocks: None.
+
+James: Yesterday I studied for panel interview. Today I will work on the project and prepare for AFS interview. No roadblocks.
+
+Jacarri: Yesterday I passed panel interview today I will work on talend and make p3 preparations. no roadblocks.
