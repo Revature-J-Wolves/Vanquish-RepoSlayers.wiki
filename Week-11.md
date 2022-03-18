@@ -77,3 +77,19 @@ Johnathan: Had my AFS interview. Today: Panel interview. Roadblocks: None.
 James: Yesterday I studied for panel interview. Today I will work on the project and prepare for AFS interview. No roadblocks.
 
 Jacarri: Yesterday I passed panel interview today I will work on talend and make p3 preparations. no roadblocks.
+
+# Friday
+
+Zahtae: Yesterday I studied for interview. Today I will do the same. No roadblocks
+
+Jacarri: Yesterday I looked and researched key points the panel said I need to refresh my mind on Today I will continue researching Definitely no roadblocks
+
+Abdul: Yesterday I worked on the project and studying overall study materials and preparing for the client interview. Today I will attend the client interview. Roadblocks overall study materials.
+
+James: Yesterday I passed panel and prepared for AFS interview. Today I will have that interview and try running a Talend job to answer my project question. No roadblocks.
+
+Nathan: Yesterday I had my AFS interview and worked on the question bank. Today I will work on the question bank. No roadblocks
+
+Jesus: Yesterday I passed my panel interview and completed my first Talend job with the help of Johnathan. Today I will look at the code to see what alterations can be made to the tables. So far no roadblocks.
+
+Johnathan: Yesterday I passed my panel interview. Today: Review material I missed and work on project 3. Roadblocks: None.
