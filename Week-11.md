@@ -93,3 +93,6 @@ Nathan: Yesterday I had my AFS interview and worked on the question bank. Today 
 Jesus: Yesterday I passed my panel interview and completed my first Talend job with the help of Johnathan. Today I will look at the code to see what alterations can be made to the tables. So far no roadblocks.
 
 Johnathan: Yesterday I passed my panel interview. Today: Review material I missed and work on project 3. Roadblocks: None.
+
+James Bowen: Yesterday: Passed panel and went over the information that I missed. Today: Go over the project and try to get it working on my system. Roadblocks: None
+
