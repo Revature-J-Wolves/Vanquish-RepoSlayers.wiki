@@ -15,3 +15,5 @@ J.D. - Yesterday: Caught up on some stuff that I needed to get caught up on. Tod
 Nathan - Yesterday I studied for my panel. Today I had my panel and will work on project 3. No roadblocks.
 
 Abdul - This weekend reviewing and studying overall study materials to prepare for the upcoming panel interview. Today I will continue reviewing and working on the project.
+
+Johnathan - Enjoyed my weekend. Today I'll help on project 3. No roadblocks.
