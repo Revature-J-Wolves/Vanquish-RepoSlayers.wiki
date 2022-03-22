@@ -34,7 +34,7 @@ Abdul - Yesterday I reviewed the overall study materials for my upcoming panel i
 
 Jacarri - Yesterday reviewed curriculum and followed Jesus screen share of his js work. Today I want to prepare the presentation and no roadblocks
 
-Johnathan - 
+Johnathan - Yesterday: Reviewed project 3 details. Today: Figure out presentation Roadblocks: None.
 
 Yasin - Yesterday I prepared for my panel interview. Today I will work on project 3's powerpoint and/or attempt to make our web page for displaying charts more dynamic. No roadblocks
 
