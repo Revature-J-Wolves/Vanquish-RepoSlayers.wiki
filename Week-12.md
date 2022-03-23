@@ -50,12 +50,13 @@ James - Yesterday I worked on project 3 stuff. Today I will continue to work on 
 
 Jacarri - Yesterday I worked on project 3. Today I will work on project presentations. No roadblocks
 
-JD - Yesterday: I went over the different aspects of the project to find out how I could get better at them. Today: I will prep for presentation. Roadblocks; None
+JD - Yesterday I went over the different aspects of the project to find out how I could get better at them. Today I will prep for presentation. Roadblocks; None
 
 Abdul - Yesterday I reviewed and studying for the panel interview. Today I will work on the project. Roadblocks overall study materials.
 
-Johnathan - 
+Johnathan - Yesterday I went over the project details. Today I will go over the presentation. Roadblocks: None.
 
-Jesus - 
+Jesus - Yesterday I finished the project and I implemented a static table and changed the color of the charts to look better. Today I plan on getting some practice in for the presentation.
+
 
 
