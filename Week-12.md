@@ -38,3 +38,24 @@ Johnathan - Yesterday: Reviewed project 3 details. Today: Figure out presentatio
 
 Yasin - Yesterday I prepared for my panel interview. Today I will work on project 3's powerpoint and/or attempt to make our web page for displaying charts more dynamic. No roadblocks
 
+# Wednesday
+
+Zee - Yesterday I passed the panel & worked on p3. Today I will work on p3. No roadblocks
+
+Nathan - Yesterday I worked on the project 3 presentation. Today I will continue to work on the presentation. No roadblocks.
+
+Yasin - Yesterday I took my panel interview. Today I will practice my project 3 presentation. No roadblocks
+
+James - Yesterday I worked on project 3 stuff. Today I will continue to work on project 3 stuff. No roadblocks.
+
+Jacarri - Yesterday I worked on project 3. Today I will work on project presentations. No roadblocks
+
+JD - Yesterday: I went over the different aspects of the project to find out how I could get better at them. Today: I will prep for presentation. Roadblocks; None
+
+Abdul - Yesterday I reviewed and studying for the panel interview. Today I will work on the project. Roadblocks overall study materials.
+
+Johnathan - 
+
+Jesus - 
+
+
